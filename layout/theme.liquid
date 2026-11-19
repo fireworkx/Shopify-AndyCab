@@ -421,7 +421,11 @@
     <script src="https://embed.payjustnow.com/product/js/product.js" defer></script>
     <script>
       function onLoad() {
-        setPJNProductAmounts( {{ product.price }} , 3);
+        {%- if product -%}
+        if (typeof setPJNProductAmounts === "function") {
+          setPJNProductAmounts({{ product.price | json }}, 3);
+        }
+        {%- endif -%}
       }
     </script>
   </head>

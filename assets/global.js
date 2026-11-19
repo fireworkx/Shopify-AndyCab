@@ -1484,18 +1484,9 @@ if (!customElements.get("bulk-add")) {
   customElements.define("bulk-add", BulkAdd);
 }
 
-const image_container = document.querySelectorAll(".card-image-container")[0];
-const buy_online_container = document.querySelectorAll(
-  ".how-buying-content-container"
-)[0];
-
-// if (buy_online_container) {
-  image_container.addEventListener("click", () => {
-    console.log("test")
+// "How buying works" image on the product page opens the buyers process page.
+document.querySelectorAll(".card-image-container").forEach((el) => {
+  el.addEventListener("click", () => {
     window.open("/pages/buyers-process", "_blank");
-    // buy_online_container.scrollIntoView({
-    //   behavior: "smooth",
-    //   block: "center",
-    // });
   });
-// }
+});
