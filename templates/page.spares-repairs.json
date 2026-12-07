@@ -118,6 +118,16 @@
     "d9a9b4f5-cd55-4b7a-9db3-87974c994f29": {
       "type": "multicolumn",
       "blocks": {
+        "column_KbENiK": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Andy-Cab-Elf.png",
+            "title": "Congrats",
+            "text": "<p>You found me!</p>",
+            "link_label": "Click to enter",
+            "link": "https://docs.google.com/forms/d/e/1FAIpQLSfSc2w1B27WHKGHGEwOgIG9dVHLUyoz2Ocq4ky2xdDNQ8EUkw/viewform"
+          }
+        },
         "template--15924919697579__d9a9b4f5-cd55-4b7a-9db3-87974c994f29-16651395131d15951d-0": {
           "type": "column",
           "settings": {
@@ -200,6 +210,7 @@
         }
       },
       "block_order": [
+        "column_KbENiK",
         "template--15924919697579__d9a9b4f5-cd55-4b7a-9db3-87974c994f29-16651395131d15951d-0",
         "template--15924919697579__d9a9b4f5-cd55-4b7a-9db3-87974c994f29-16651395131d15951d-1",
         "2b2d769d-d9b3-4ccf-ab12-a582874f348a",
