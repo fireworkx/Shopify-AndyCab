@@ -122,9 +122,9 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/Andy-Cab-Elf.png",
-            "title": "Congrats",
-            "text": "",
-            "link_label": "Click to enter",
+            "title": "You found me",
+            "text": "<p><a href=\"https://docs.google.com/forms/d/e/1FAIpQLSfSc2w1B27WHKGHGEwOgIG9dVHLUyoz2Ocq4ky2xdDNQ8EUkw/viewform\" target=\"_blank\" title=\"https://docs.google.com/forms/d/e/1FAIpQLSfSc2w1B27WHKGHGEwOgIG9dVHLUyoz2Ocq4ky2xdDNQ8EUkw/viewform\">Click to Enter</a></p>",
+            "link_label": "",
             "link": "https://docs.google.com/forms/d/e/1FAIpQLSfSc2w1B27WHKGHGEwOgIG9dVHLUyoz2Ocq4ky2xdDNQ8EUkw/viewform"
           }
         },
