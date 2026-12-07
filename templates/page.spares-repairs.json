@@ -123,7 +123,7 @@
           "settings": {
             "image": "shopify://shop_images/Andy-Cab-Elf.png",
             "title": "Congrats",
-            "text": "<p>You found me!</p>",
+            "text": "",
             "link_label": "Click to enter",
             "link": "https://docs.google.com/forms/d/e/1FAIpQLSfSc2w1B27WHKGHGEwOgIG9dVHLUyoz2Ocq4ky2xdDNQ8EUkw/viewform"
           }
